@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "pdTRx/8Vpbg=",
+  "success": false,
+  "projectFilePath": "/home/abdullah/newfolder/dotnet-practice/MyApi/MyApi.csproj",
+  "expectedPackageFiles": [
+    "/home/abdullah/.nuget/packages/microsoft.aspnetcore.openapi/8.0.27/microsoft.aspnetcore.openapi.8.0.27.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/microsoft.entityframeworkcore.sqlserver/11.0.0-preview.4.26230.115/microsoft.entityframeworkcore.sqlserver.11.0.0-preview.4.26230.115.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/microsoft.openapi/1.6.14/microsoft.openapi.1.6.14.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/swashbuckle.aspnetcore/6.6.2/swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/swashbuckle.aspnetcore.swagger/6.6.2/swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.6.2/swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "/home/abdullah/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.6.2/swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1202",
+      "level": "Error",
+      "message": "Package Microsoft.EntityFrameworkCore.SqlServer 11.0.0-preview.4.26230.115 is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Package Microsoft.EntityFrameworkCore.SqlServer 11.0.0-preview.4.26230.115 supports: net11.0 (.NETCoreApp,Version=v11.0)",
+      "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
